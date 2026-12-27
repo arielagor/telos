@@ -30,8 +30,9 @@ from typing import Optional
 
 # Newest SOTA model per family, resolved at import from env overrides (so the toolkit
 # tracks "newest available" without a code change). Defaults verified live 2026-06-26;
-# Claude bumped to Opus 5.5 on 2026-09-25 (live in the Max-plan ledger).
-CLAUDE_MODEL = os.environ.get("TELOS_CLAUDE_MODEL", "claude-opus-5-5")
+# Claude bumped to Opus 5.5 on 2026-09-25 and to Opus 5.6 on 2026-12-26. Set
+# TELOS_CLAUDE_MODEL to reproduce a recorded run on the model it used.
+CLAUDE_MODEL = os.environ.get("TELOS_CLAUDE_MODEL", "claude-opus-5-6")
 # Default moved to Gemini 4 Neon on 2026-11-18 (frontier judge seat). The 2026-06-26 pilot in
 # results/ ran on gemini-3.1-pro-preview; set TELOS_GEMINI_MODEL to reproduce it exactly.
 GEMINI_MODEL = os.environ.get("TELOS_GEMINI_MODEL", "gemini-4-neon")
